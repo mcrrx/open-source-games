@@ -203,6 +203,11 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 ## Puzzle games
 
 - **[BlockOut II](http://www.blockout.net/blockout2)** - A free adaptation of the original BlockOut® DOS game edited by California Dreams in 1989. [[source]](https://sourceforge.net/projects/blockout/files/blockout/BlockOut%202.5)
+- 
+
+
+- **[HTML5 Japanese Logic Puzzles](https://tapgamehub.com/topics/japanese-logic-puzzles)** - Browser-playable collection of classic Japanese logic puzzles (Nonogram, Sudoku, Minesweeper, Slitherlink, Kakuro, and more) licensed under MIT. [[source]](https://github.com/mcrrx/html5-logic-puzzles)
+
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
